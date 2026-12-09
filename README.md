@@ -1,16 +1,12 @@
 # Phoenix Evidence Infrastructure
 
-Customer-facing website with a synthetic interactive agent evaluation demo.
+Customer-facing website with a synthetic interactive agent-evaluation demo.
 
-## GitHub Pages
+## Live site
 
-The complete site is at the repository root: index.html, style.css and app.js. No build, package installation or custom Actions workflow is required.
+[Open Phoenix Evidence Infrastructure](https://agentzeta.github.io/phoenix-evidence-infrastructure/)
 
-In Settings → Pages select **Deploy from a branch**, **main**, **/(root)** and Save. GitHub's built-in Pages deployment publishes:
-
-https://agentzeta.github.io/phoenix-evidence-infrastructure/
-
-The setting must be enabled before that URL serves the site. The old custom workflow was removed after it failed before running steps. The original site/ copy is retained for compatibility; root files are the Pages publication source.
+GitHub Actions publishes the root `index.html`, `style.css`, and `app.js` from `main`. The deployment workflow is `.github/workflows/pages.yml`.
 
 ## Demo scope
 
